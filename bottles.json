@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Water Bottle",
+    "material": "Plastic",
+    "capacity": "1L",
+    "color": "Blue",
+    "price": 50,
+    "canHoldHotCold": false,
+    "img": "https://example.com/water-bottle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Juice Bottle",
+    "material": "Glass",
+    "capacity": "500ml",
+    "color": "Orange",
+    "price": 120,
+    "canHoldHotCold": false,
+    "img": "https://example.com/juice-bottle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Milk Bottle",
+    "material": "Plastic",
+    "capacity": "1.5L",
+    "color": "White",
+    "price": 80,
+    "canHoldHotCold": false,
+    "img": "https://example.com/milk-bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Soft Drink Bottle",
+    "material": "Plastic",
+    "capacity": "2L",
+    "color": "Green",
+    "price": 100,
+    "canHoldHotCold": false,
+    "img": "https://example.com/softdrink-bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Thermo Flask",
+    "material": "Steel",
+    "capacity": "750ml",
+    "color": "Silver",
+    "price": 350,
+    "canHoldHotCold": true,
+    "img": "https://example.com/thermo-flask.jpg"
+  }
+]
